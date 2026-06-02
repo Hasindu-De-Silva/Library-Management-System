@@ -1,0 +1,107 @@
+.dashboard-welcome-card {
+    background: linear-gradient(135deg, #2b6777 0%, #52ab98 100%) !important;
+    border: none !important;
+    border-radius: 20px !important;
+    padding: 30px 40px !important;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(43, 103, 119, 0.15) !important;
+    color: #ffffff !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-welcome-card::after {
+    content: '';
+    position: absolute;
+    right: -10%;
+    bottom: -30%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    pointer-events: none;
+}
+
+.welcome-title {
+    color: #ffffff !important;
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    margin-bottom: 8px !important;
+}
+
+.welcome-subtitle {
+    color: #c8d8e4 !important;
+    font-size: 16px;
+    font-weight: 500;
+    max-width: 600px;
+}
+
+.stat-card {
+    border: 1px solid rgba(200, 216, 228, 0.4) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    background: #ffffff !important;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(43, 103, 119, 0.08) !important;
+    border-color: #52ab98 !important;
+}
+
+.stat-icon-wrapper {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.stat-value {
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    color: #2b6777 !important;
+    line-height: 1.2;
+}
+
+.stat-title {
+    color: #64748b !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px !important;
+}
+
+.quick-action-card {
+    border-radius: 16px !important;
+    border: 1px solid rgba(200, 216, 228, 0.4) !important;
+    cursor: pointer;
+    transition: all 0.2s ease !important;
+}
+
+.quick-action-card:hover {
+    background-color: #f2f2f2 !important;
+    border-color: #2b6777 !important;
+}
+
+.quick-action-icon {
+    font-size: 20px;
+    color: #2b6777;
+    margin-bottom: 10px;
+}
+
+.quick-action-title {
+    font-weight: 700;
+    color: #2b6777;
+    margin-bottom: 4px;
+}
+
+.quick-action-desc {
+    color: #64748b;
+    font-size: 12px;
+}

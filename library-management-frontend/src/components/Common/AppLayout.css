@@ -1,0 +1,115 @@
+.app-sider {
+    background: #2b6777 !important;
+    box-shadow: 4px 0 20px rgba(43, 103, 119, 0.08);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo-container {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    background: rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    margin-bottom: 15px;
+}
+
+.logo-icon {
+    font-size: 26px;
+    color: #52ab98; /* Sage green icon */
+    animation: rotateSlow 15s linear infinite;
+}
+
+.logo-text {
+    margin-left: 12px;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #ffffff 0%, #c8d8e4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px !important;
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border-bottom: 1px solid rgba(200, 216, 228, 0.3) !important;
+    z-index: 10;
+}
+
+.trigger-btn {
+    font-size: 20px !important;
+    width: 48px !important;
+    height: 48px !important;
+    color: #2b6777 !important;
+    border-radius: 10px !important;
+    transition: all 0.2s ease !important;
+}
+
+.trigger-btn:hover {
+    background-color: rgba(82, 171, 152, 0.1) !important;
+    color: #52ab98 !important;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 12px;
+    background: #f2f2f2;
+    border: 1px solid rgba(200, 216, 228, 0.3);
+    transition: all 0.3s ease;
+}
+
+.user-profile:hover {
+    background: #c8d8e4;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(43, 103, 119, 0.05);
+}
+
+.user-avatar {
+    background-color: #2b6777 !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.user-name {
+    margin-left: 10px;
+    font-weight: 600;
+    color: #2b6777;
+    font-size: 14px;
+}
+
+.ant-menu-item {
+    border-radius: 10px !important;
+    margin: 4px 12px !important;
+    width: calc(100% - 24px) !important;
+    transition: all 0.3s ease !important;
+}
+
+.ant-menu-item-selected {
+    box-shadow: 0 4px 15px rgba(82, 171, 152, 0.25) !important;
+}
+
+.ant-menu-item:hover {
+    transform: translateX(4px);
+}
+
+@keyframes rotateSlow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
